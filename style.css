@@ -1,0 +1,122 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+main {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	width: 80%;
+	font-family: "league spartan";
+	gap: 50px;
+}
+
+.all1 {
+	display: flex;
+	flex-direction: row;
+    justify-content: space-between;
+}
+.allpg {
+	display: flex;
+	align-items: end;
+	justify-content: center;
+	color: white;
+	gap: 30px;
+    width: 100%
+}
+.stars {
+	display: flex;
+    justify-content: end;
+	flex-direction: column;
+	color: #512051;
+	font-weight: 700;
+	gap: 10px;
+}
+.dixk {
+	display: flex;
+	flex-direction: column;
+	width: 30%;
+}
+.etoile1 {
+	display: flex;
+	flex-direction: row;
+	gap: 7px;
+	background-color: #f7f2f7;
+	border-radius: 8px;
+	padding: 7px 15px;
+}
+.etoile2 {
+	display: flex;
+	flex-direction: row;
+	gap: 7px;
+	background-color: #f7f2f7;
+	border-radius: 8px;
+	padding: 7px 15px;
+}
+.etoile3 {
+	display: flex;
+	flex-direction: row;
+	gap: 7px;
+	background-color: #f7f2f7;
+	border-radius: 8px;
+	padding: 7px 15px;
+}
+.img1 {
+    margin-top: 15px;
+	width: 40px;
+	height: 40px;
+	border-radius: 99999px;
+	object-fit: cover;
+}
+h1 {
+	color: #512051;
+	letter-spacing: -2px;
+	font-weight: 700;
+    font-size: 56px;
+}
+.p1 {
+	letter-spacing: -0.63px;
+	color: #927b91;
+}
+.vrf {
+	color: #ee69a4;
+}
+.pg1 {
+	background-color: #512051;
+	border-radius: 8px;
+    padding: 20px;
+    width: 32%;
+}
+.pg2 {
+	border-radius: 8px;
+	background-color: #512051;
+    padding: 20px;
+    width: 30%;
+}
+.pg3 {
+	border-radius: 8px;
+	background-color: #512051;
+    padding: 20px;
+    width: 30%;
+}
+.pp {
+    display: flex;
+    overflow-wrap: break-word;
+}
+.colton {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.irene {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.anne {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
